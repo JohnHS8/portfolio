@@ -136,6 +136,20 @@ nav{position:sticky;top:0;z-index:50;background:var(--nav-bg);backdrop-filter:bl
 .row .when{font-size:12px;text-transform:uppercase;letter-spacing:.05em;color:var(--accent-dim);padding-top:3px}
 .row h3{font-weight:700;font-size:1rem;text-transform:uppercase;letter-spacing:.04em;margin-bottom:7px}
 .row p{color:var(--ink-dim);max-width:64ch}
+/* Eventi */
+.events-pad{padding:6px 4px 40px}
+.ev-head{font-family:var(--font-mono);font-weight:500;font-size:11.5px;text-transform:uppercase;letter-spacing:.08em;color:var(--accent);margin:0 0 12px}
+#eventsPastBox{margin-top:46px}
+.ev-row{grid-template-columns:200px 1fr}
+.ev-row .when{font-family:var(--font-mono)}
+@media (max-width:860px){.ev-row{grid-template-columns:1fr}}
+.ev-row h3 a{color:inherit;text-decoration:none;border-bottom:1px solid var(--line-2)}
+.ev-row h3 a:hover{color:var(--accent);border-color:var(--accent)}
+.ev-row .ev-place{color:var(--ink-2);margin-bottom:4px}
+.ev-row .ev-info{font-size:.9rem}
+.ev-link{display:inline-block;margin-top:8px;font-family:var(--font-mono);font-size:11px;text-transform:uppercase;letter-spacing:.06em;color:var(--accent);text-decoration:none}
+.ev-past .ev-row{opacity:.55}
+.ev-empty{color:var(--ink-dim);padding:18px 0}
 
 /* Bio */
 .bio-pad{padding:16px 4px 40px}

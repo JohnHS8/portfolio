@@ -130,7 +130,7 @@
   var tabsBox = document.getElementById('worksTabs');
   if(tabsBox){
     var tabs = tabsBox.querySelectorAll('.tab');
-    var panels = { works: document.getElementById('panel-works'), teaching: document.getElementById('panel-teaching'), bio: document.getElementById('panel-bio'), contact: document.getElementById('panel-contact') };
+    var panels = { works: document.getElementById('panel-works'), teaching: document.getElementById('panel-teaching'), bio: document.getElementById('panel-bio'), contact: document.getElementById('panel-contact'), events: document.getElementById('panel-events') };
     var menuBtn = document.getElementById('tabMenuBtn');
     var curTab = document.getElementById('curTab');
     function syncCur(){
@@ -152,6 +152,7 @@
         panels.teaching.hidden = panel !== 'teaching';
         panels.bio.hidden = panel !== 'bio';
         if(panels.contact) panels.contact.hidden = panel !== 'contact';
+        if(panels.events) panels.events.hidden = panel !== 'events';
         if(cat){
           document.querySelectorAll('#worksGrid .wk').forEach(function(wk){
             wk.hidden = (cat !== 'all' && wk.getAttribute('data-cat') !== cat);

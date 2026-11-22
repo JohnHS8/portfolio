@@ -61,6 +61,7 @@
     <a href="#works" data-tab-cat="ost" data-it="OST e sound design" data-en="OST &amp; sound design">OST e sound design</a><span class="ln" aria-hidden="true"></span>
     <a href="#works" data-tab-panel="teaching" data-it="Didattica" data-en="Teaching">Didattica</a><span class="ln" aria-hidden="true"></span>
     <a href="#works" data-tab-panel="bio">Bio</a><span class="ln" aria-hidden="true"></span>
+    <a href="#works" data-tab-panel="events" data-it="Eventi" data-en="Events">Eventi</a><span class="ln" aria-hidden="true"></span>
     <a href="#works" data-tab-panel="contact" data-it="Contatti" data-en="Contact">Contatti</a>
   </nav>
   <div class="tabs-mob">
@@ -75,6 +76,7 @@
     <button class="tab" data-cat="ost"><span class="t-full" data-it="OST e sound design" data-en="OST &amp; sound design">OST e sound design</span><span class="t-short">OST</span></button>
     <button class="tab" data-panel="teaching"><span class="t-full" data-it="Didattica e ricerca" data-en="Teaching &amp; research">Didattica e ricerca</span><span class="t-short" data-it="Didattica" data-en="Teaching">Didattica</span></button>
     <button class="tab" data-panel="bio">Bio</button>
+    <button class="tab" data-panel="events" data-it="Eventi" data-en="Events">Eventi</button>
     <button class="tab" data-panel="contact" data-it="Contatti" data-en="Contact">Contatti</button>
   </div>
 </header>
@@ -84,6 +86,17 @@
 
     <div class="tab-panel" id="panel-works">
       <div class="cat-works" id="worksGrid"></div>
+    </div>
+
+    <div class="tab-panel" id="panel-events" hidden>
+      <div class="events-pad">
+        <h2 class="ev-head" data-it="Prossimi" data-en="Upcoming">Prossimi</h2>
+        <div class="rows" id="eventsUpcoming"></div>
+        <div id="eventsPastBox" hidden>
+          <h2 class="ev-head" data-it="Passati" data-en="Past">Passati</h2>
+          <div class="rows ev-past" id="eventsPast"></div>
+        </div>
+      </div>
     </div>
 
     <div class="tab-panel" id="panel-teaching" hidden>
@@ -186,6 +199,7 @@
 </footer>
 
 <script src="progetti.js"></script>
+<script src="eventi.js"></script>
 <script src="main.js"></script>
 </body>
 </html>
