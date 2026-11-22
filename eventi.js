@@ -46,8 +46,8 @@ window.EVENTI = [
   {
     data: "2027-01-12",
     ora: null,
-    titolo: { it: "live@CIRMMT — Francesco Perissi & Giovanni Magaglio", en: "live@CIRMMT — Francesco Perissi & Giovanni Magaglio" },
-    info:   null,
+    titolo: { it: "Francesco Perissi & Giovanni Magaglio: X6 Hexaphonic Spatialized Guitar A/V", en: "Francesco Perissi & Giovanni Magaglio: X6 Hexaphonic Spatialized Guitar A/V" },
+    info:   { it: "live@CIRMMT", en: "live@CIRMMT" },
     luogo:  { it: "CIRMMT, Montréal", en: "CIRMMT, Montréal" },
     link: null,
     progetto: "x6"
