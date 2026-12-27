@@ -149,7 +149,7 @@
         var cat = tab.getAttribute('data-cat');
         var panel = tab.getAttribute('data-panel');
         panels.works.hidden = !cat;
-        panels.teaching.hidden = panel !== 'teaching';
+        if(panels.teaching) panels.teaching.hidden = panel !== 'teaching';
         panels.bio.hidden = panel !== 'bio';
         if(panels.contact) panels.contact.hidden = panel !== 'contact';
         if(panels.events) panels.events.hidden = panel !== 'events';

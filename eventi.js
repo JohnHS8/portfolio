@@ -25,15 +25,6 @@ window.EVENTI = [
     progetto: null
   },
   {
-    data: "2026-12",
-    ora: null,
-    titolo: { it: "Live con Giulia Tagliavia", en: "Live with Giulia Tagliavia" },
-    info:   { it: "Data e luogo in via di definizione", en: "Date and venue to be announced" },
-    luogo:  { it: "Palermo", en: "Palermo" },
-    link: null,
-    progetto: null
-  },
-  {
     data: "2026-12-30",
     ora: "19:00",
     titolo: { it: "Fixed Room — Ascolto continuo", en: "Fixed Room — Continuous listening" },
